@@ -745,16 +745,30 @@
     },
     {
       "id": 318,
-      "title": "Grand Theft Auto IV",
+      "title": "Grand Theft Auto IV (WIP)",
       "image": "../assets/imgs/games/icons/gta4.webp",
-      "url": "https://bigpicture.playtab.fun/play/gran-theft-auto-iv",
+      "url": "https://gta4.fiveplay.lol/",
       "proxy": true
     },
     {
       "id": 319,
-      "title": "Grand Theft Auto V",
+      "title": "Grand Theft Auto V (WIP)",
       "image": "../assets/imgs/games/icons/gta5.jpg",
       "url": "https://bigpicture.playtab.fun/play/gta-5",
+      "proxy": true
+    },
+    {
+      "id": 320,
+      "title": "Grand Theft Auto: San Andreas",
+      "image": "../assets/imgs/games/icons/gta-san-andreas.webp",
+      "url": "https://truffled.lol/games/gtasan/index.html",
+      "proxy": true
+    },
+    {
+      "id": 321,
+      "title": "Grand Theft Auto: Vice City",
+      "image": "../assets/imgs/games/icons/gta-vice-city.png",
+      "url": "https://orangeify.github.io/blooket-games/gta-vice-city/index.html",
       "proxy": true
     },
     {
