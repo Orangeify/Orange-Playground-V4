@@ -781,22 +781,36 @@
     {
       "id": 87,
       "title": "Guess Who?",
-      "image": "",
+      "image": "../assets/imgs/games/icons/guess-who.jpg",
       "url": "https://storage.y8.com/y8-studio/html5/akeemywka/guess_who_v2/?key=y8&value=default",
       "proxy": true
     },
     {
       "id": 88,
       "title": "Half-Life",
-      "image": "",
+      "image": "../assets/imgs/games/icons/half-life.jpg",
       "url": "https://x8bitrain.github.io/webXash/",
       "proxy": true
     },
     {
       "id": 89,
       "title": "Happy Wheels",
-      "image": "",
+      "image": "../assets/imgs/games/icons/happy-wheels.jpg",
       "url": "https://orangeify.github.io/blooket-games/happywheels/index.html",
+      "proxy": true
+    },
+    {
+      "id": 323,
+      "title": "Hollow Knight",
+      "image": "../assets/imgs/games/icons/hollow-knight.png",
+      "url": "https://orangeify.github.io/blooket-games/hollow-knight/index.html",
+      "proxy": true
+    },
+    {
+      "id": 324,
+      "title": "Hollow Knight: Silksong",
+      "image": "../assets/imgs/games/icons/hollow-knight-silksong.webp",
+      "url": "https://orangeify.github.io/blooket-games/hollow-knight-silksong/index.html",
       "proxy": true
     },
     {
