@@ -436,6 +436,13 @@
       "proxy": true
     },
     {
+      "id": 322,
+      "title": "Doki Doki Literature Club",
+      "image": "../assets/imgs/games/icons/ddlc.webp",
+      "url": "https://emeraldgreenr.github.io/",
+      "proxy": true
+    },
+    {
       "id": 49,
       "title": "Donkey Kong",
       "image": "../assets/imgs/games/icons/donkey-kong.jpg",
