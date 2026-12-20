@@ -823,8 +823,8 @@
     {
       "id": 91,
       "title": "I Don't Even Know",
-      "image": "",
-      "url": "https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/idontevenknow.swf&w=550&h=400&warnsupport=true",
+      "image": "../assets/imgs/games/icons/i-don't-even-know.png",
+      "url": "https://orangeify.github.io/blooket-games/i-don't-even-know/index.html",
       "proxy": true
     },
     {
