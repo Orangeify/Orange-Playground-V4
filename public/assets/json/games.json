@@ -877,10 +877,31 @@
       "proxy": true
     },
     {
+      "id": 327,
+      "title": "Johnny Rocketfingers",
+      "image": "../assets/imgs/games/icons/johnny-rocketfingers.jpg",
+      "url": "https://orangeify.github.io/blooket-games/johnny-rocketfingers/index.html",
+      "proxy": true
+    },
+    {
       "id": 97,
       "title": "Just Hit the Button",
-      "image": "",
+      "image": "../assets/imgs/games/icons/just-hit-the-button.jpg",
       "url": "https://retryables.com/games/just_hit_the_button",
+      "proxy": true
+    },
+    {
+      "id": 328,
+      "title": "Just Shapes & Beats",
+      "image": "../assets/imgs/games/icons/just-shapes-and-beats.png",
+      "url": "https://orangeify.github.io/blooket-games/just-shapes-and-beats/index.html",
+      "proxy": true
+    },
+    {
+      "id": 329,
+      "title": "Kerbal Space Program",
+      "image": "../assets/imgs/games/icons/kerbal-space-program.webp",
+      "url": "https://ksp.ishotupa.school/ksp/",
       "proxy": true
     },
     {
