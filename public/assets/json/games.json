@@ -818,14 +818,14 @@
       "title": "I Don't Even Game",
       "image": "../assets/imgs/games/icons/i-don't-even-game.png",
       "url": "https://orangeify.github.io/blooket-games/i-don't-even-game/index.html",
-      "proxy": true
+      "proxy": false
     },
     {
       "id": 91,
       "title": "I Don't Even Know",
       "image": "../assets/imgs/games/icons/i-don't-even-know.png",
       "url": "https://orangeify.github.io/blooket-games/i-don't-even-know/index.html",
-      "proxy": true
+      "proxy": false
     },
     {
       "id": 325,
@@ -881,7 +881,7 @@
       "title": "Johnny Rocketfingers",
       "image": "../assets/imgs/games/icons/johnny-rocketfingers.jpg",
       "url": "https://orangeify.github.io/blooket-games/johnny-rocketfingers/index.html",
-      "proxy": true
+      "proxy": false
     },
     {
       "id": 97,
