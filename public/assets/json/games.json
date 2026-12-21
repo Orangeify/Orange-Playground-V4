@@ -828,16 +828,23 @@
       "proxy": true
     },
     {
+      "id": 325,
+      "title": "I Wanna Be the Guy",
+      "image": "../assets/imgs/games/icons/i-wanna-be-the-guy.png",
+      "url": "https://orangeify.github.io/blooket-games/i-wanna-be-the-guy/index.html",
+      "proxy": true
+    },
+    {
       "id": 92,
       "title": "Infiltrating the Airship",
-      "image": "",
-      "url": "https://infiltrating-the-airship.game-files.crazygames.com/ruffle/infiltrating-the-airship/2/infiltrating_the_airship.html?v=1.280",
+      "image": "../assets/imgs/games/icons/infiltrating-the-airship.png",
+      "url": "https://orangeify.github.io/blooket-games/infiltrating-the-airship/index.html",
       "proxy": true
     },
     {
       "id": 93,
       "title": "Infinite Craft",
-      "image": "",
+      "image": "../assets/imgs/games/icons/infinite-craft.png",
       "url": "https://neal.fun/infinite-craft/",
       "proxy": true
     },
