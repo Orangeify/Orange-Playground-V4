@@ -942,42 +942,42 @@
     {
       "id": 101,
       "title": "Kirby Super Star",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby-super-star.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby-superstar/index.html",
       "proxy": false
     },
     {
       "id": 102,
       "title": "Kirby's Adventure",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby's-adventure.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby's-adventure/index.html",
       "proxy": false
     },
     {
       "id": 103,
       "title": "Kirby's Dream Course",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby's-dream-course.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby's-dream-course/index.html",
       "proxy": false
     },
     {
       "id": 104,
       "title": "Kirby's Dream Land",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby's-dream-land.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby's-dream-land/index.html",
       "proxy": false
     },
     {
       "id": 105,
       "title": "Kirby's Dream Land 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby's-dream-land-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby's-dream-land-2/index.html",
       "proxy": false
     },
     {
       "id": 297,
       "title": "Kirby's Dream Land 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby's-dream-land-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby's-dream-land-3/index.html",
       "proxy": false
     },
