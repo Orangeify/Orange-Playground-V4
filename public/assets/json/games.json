@@ -849,16 +849,23 @@
       "proxy": true
     },
     {
+      "id": 326,
+      "title": "Inscryption",
+      "image": "../assets/imgs/games/icons/inscryption.jpg",
+      "url": "https://wasm.rip/files/inscryption/index.html",
+      "proxy": true
+    },
+    {
       "id": 94,
       "title": "Interactive Buddy",
-      "image": "",
+      "image": "../assets/imgs/games/icons/interactive-buddy.jpg",
       "url": "https://orangeify.github.io/blooket-games/interactivebuddy/index.html",
       "proxy": true
     },
     {
       "id": 95,
       "title": "Jetpack Joyride",
-      "image": "",
+      "image": "../assets/imgs/games/icons/jetpack-joyride.png",
       "url": "https://orangeify.github.io/blooket-games/jetpack-joyride/index.html",
       "proxy": true
     },
