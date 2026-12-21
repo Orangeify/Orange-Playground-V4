@@ -852,7 +852,7 @@
       "id": 326,
       "title": "Inscryption",
       "image": "../assets/imgs/games/icons/inscryption.jpg",
-      "url": "https://wasm.rip/files/inscryption/index.html",
+      "url": "https://reeyuki.github.io/InscryptionWebport/",
       "proxy": true
     },
     {
@@ -898,6 +898,13 @@
       "proxy": true
     },
     {
+      "id": 331,
+      "title": "Keep Talking and Nobody Explodes",
+      "image": "../assets/imgs/games/icons/keep-talking-and-nobody-explodes.png",
+      "url": "https://squidward5.github.io/ktane-webport/",
+      "proxy": true
+    },
+    {
       "id": 329,
       "title": "Kerbal Space Program",
       "image": "../assets/imgs/games/icons/kerbal-space-program.webp",
@@ -905,23 +912,30 @@
       "proxy": true
     },
     {
+      "id": 330,
+      "title": "Kindergarten",
+      "image": "../assets/imgs/games/icons/kindergarten.png",
+      "url": "https://orangeify.github.io/blooket-games/kindergarten/index.html",
+      "proxy": true
+    },
+    {
       "id": 98,
       "title": "Kirby 64: The Crystal Shards",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby64-the-crystal-shards.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby64-the-crystal-shards/index.html",
       "proxy": false
     },
     {
       "id": 99,
       "title": "Kirby and the Amazing Mirror",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby-and-the-amazing-mirror.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby-and-the-amazing-mirror/index.html",
       "proxy": false
     },
     {
       "id": 100,
       "title": "Kirby: Nightmare in Dreamland",
-      "image": "",
+      "image": "../assets/imgs/games/icons/kirby-nightmare-in-dreamland.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/kirby-nightmare-in-dreamland/index.html",
       "proxy": false
     },
