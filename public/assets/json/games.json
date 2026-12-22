@@ -984,8 +984,22 @@
     {
       "id": 106,
       "title": "Krunker",
-      "image": "",
+      "image": "../assets/imgs/games/icons/krunker.jpg",
       "url": "https://orangeify.github.io/blooket-games/krunker/index.html",
+      "proxy": true
+    },
+    {
+      "id": 332,
+      "title": "Learn to Fly",
+      "image": "../assets/imgs/games/icons/learn-to-fly.webp",
+      "url": "https://orangeify.github.io/blooket-games/learntofly/index.html",
+      "proxy": true
+    },
+    {
+      "id": 333,
+      "title": "Learn to Fly 2",
+      "image": "../assets/imgs/games/icons/learn-to-fly-2.png",
+      "url": "https://orangeify.github.io/blooket-games/learntofly2/index.html",
       "proxy": true
     },
     {
