@@ -982,6 +982,13 @@
       "proxy": false
     },
     {
+      "id": 336,
+      "title": "Krillion",
+      "image": "../assets/imgs/games/icons/krillion.png",
+      "url": "https://krillion.io/",
+      "proxy": true
+    },
+    {
       "id": 106,
       "title": "Krunker",
       "image": "../assets/imgs/games/icons/krunker.jpg",
