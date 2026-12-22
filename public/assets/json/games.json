@@ -1026,56 +1026,56 @@
     {
       "id": 107,
       "title": "Ludo King",
-      "image": "",
+      "image": "../assets/imgs/games/icons/ludo-king.jpg",
       "url": "https://ludoking.com/play/",
       "proxy": true
     },
     {
       "id": 108,
       "title": "MageClash.io",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mageclash-io.jpg",
       "url": "https://www.mageclash.io/",
       "proxy": true
     },
     {
       "id": 109,
       "title": "Make it Meme",
-      "image": "",
-      "url": "https://unblockedgamesg.org/iframes/make-it-meme-main/",
+      "image": "../assets/imgs/games/icons/make-it-meme.jpg",
+      "url": "https://makeitmeme.com/",
       "proxy": true
     },
     {
       "id": 110,
       "title": "Mario & Luigi: Bowser's Inside Story",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario&luigi-bowser's-inside-story.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario&luigi-bowser's-inside-story/index.html",
       "proxy": false
     },
     {
       "id": 111,
       "title": "Mario & Luigi: Partners in Time",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario&luigi-partners-in-time.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario&luigi-partners-in-time/index.html",
       "proxy": false
     },
     {
       "id": 112,
       "title": "Mario & Luigi Superstar Saga",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario&luigi-superstar-saga.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario&luigi-superstar-saga/index.html",
       "proxy": false
     },
     {
       "id": 113,
       "title": "Mario Kart 64",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-kart-64.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-kart-64/index.html",
       "proxy": false
     },
     {
       "id": 114,
       "title": "Mario Kart DS",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-kart-ds.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-kart-ds/index.html",
       "proxy": false
     },
