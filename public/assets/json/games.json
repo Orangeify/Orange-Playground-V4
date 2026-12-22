@@ -1122,6 +1122,27 @@
       "proxy": false
     },
     {
+      "id": 337,
+      "title": "Meatboy",
+      "image": "../assets/imgs/games/icons/meatboy.jpg",
+      "url": "https://orangeify.github.io/blooket-games/meatboy/index.html",
+      "proxy": false
+    },
+    {
+      "id": 338,
+      "title": "Meccha Chameleon",
+      "image": "../assets/imgs/games/icons/meccha-chameleon.jpeg",
+      "url": "https://wasm.rip/files/meccha-chameleon/index.html?bgrun=1",
+      "proxy": true
+    },
+    {
+      "id": 339,
+      "title": "Melon Playground",
+      "image": "../assets/imgs/games/icons/melon-playground.webp",
+      "url": "https://orangeify.github.io/blooket-games/melon-playground/index.html",
+      "proxy": true
+    },
+    {
       "id": 121,
       "title": "Metroid",
       "image": "../assets/imgs/games/icons/metroid.png",
@@ -1134,6 +1155,13 @@
       "image": "../assets/imgs/games/icons/metroid-fusion.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/metroid-fusion/index.html",
       "proxy": false
+    },
+    {
+      "id": 340,
+      "title": "Mindwave",
+      "image": "../assets/imgs/games/icons/mindwave.webp",
+      "url": "https://orangeify.github.io/blooket-games/mindwave/index.html",
+      "proxy": true
     },
     {
       "id": 123,
