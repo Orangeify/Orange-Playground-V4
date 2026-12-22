@@ -1082,56 +1082,56 @@
     {
       "id": 115,
       "title": "Mario Kart: Super Circuit",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-kart-super-circuit.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-kart-super-circuit/index.html",
       "proxy": false
     },
     {
       "id": 116,
       "title": "Mario Paint",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-paint.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-paint/index.html",
       "proxy": false
     },
     {
       "id": 117,
       "title": "Mario Party",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-party.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-party/index.html",
       "proxy": false
     },
     {
       "id": 118,
       "title": "Mario Party 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-party-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-party-2/index.html",
       "proxy": false
     },
     {
       "id": 119,
       "title": "Mario Party 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-party-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mario-party-3/index.html",
       "proxy": false
     },
     {
       "id": 120,
       "title": "Mario vs. Donkey Kong",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mario-vs-donkey-kong.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mariovs.donkeykong/index.html",
       "proxy": false
     },
     {
       "id": 121,
       "title": "Metroid",
-      "image": "",
+      "image": "../assets/imgs/games/icons/metroid.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/metroid/index.html",
       "proxy": false
     },
     {
       "id": 122,
       "title": "Metroid Fusion",
-      "image": "",
+      "image": "../assets/imgs/games/icons/metroid-fusion.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/metroid-fusion/index.html",
       "proxy": false
     },
