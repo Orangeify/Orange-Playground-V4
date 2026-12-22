@@ -1003,6 +1003,20 @@
       "proxy": true
     },
     {
+      "id": 334,
+      "title": "Lethal Company",
+      "image": "../assets/imgs/games/icons/lethal-company.jpg",
+      "url": "https://wasm.rip/files/lethal/index.html",
+      "proxy": true
+    },
+    {
+      "id": 335,
+      "title": "Lobotomy Corporation",
+      "image": "../assets/imgs/games/icons/lobotomy-corporation.webp",
+      "url": "https://wasm.rip/files/lob-corp/index.html",
+      "proxy": true
+    },
+    {
       "id": 107,
       "title": "Ludo King",
       "image": "",
