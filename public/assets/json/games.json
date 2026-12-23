@@ -1166,14 +1166,21 @@
     {
       "id": 123,
       "title": "Minecraft",
-      "image": "",
-      "url": "https://eaglercraft.com/play/?version=1.12.2",
+      "image": "../assets/imgs/games/icons/minecraft.jpg",
+      "url": "https://eaglercraft.com/play/?version=26.4",
       "proxy": true
     },
     {
       "id": 124,
       "title": "Mine Sweeper",
-      "image": "",
+      "image": "../assets/imgs/games/icons/minesweeper.png",
+      "url": "https://orangeify.github.io/blooket-games/minesweeper/index.html",
+      "proxy": true
+    },
+    {
+      "id": 341,
+      "title": "MiSide",
+      "image": "../assets/imgs/games/icons/miside.png",
       "url": "https://orangeify.github.io/blooket-games/minesweeper/index.html",
       "proxy": true
     },
