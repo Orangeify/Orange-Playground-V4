@@ -818,7 +818,7 @@
       "title": "I Don't Even Game",
       "image": "../assets/imgs/games/icons/i-don't-even-game.png",
       "url": "https://orangeify.github.io/blooket-games/i-don't-even-game/index.html",
-      "proxy": false
+      "proxy": true
     },
     {
       "id": 91,
