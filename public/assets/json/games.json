@@ -1181,20 +1181,27 @@
       "id": 341,
       "title": "MiSide",
       "image": "../assets/imgs/games/icons/miside.png",
-      "url": "https://orangeify.github.io/blooket-games/minesweeper/index.html",
+      "url": "https://wasm.rip/files/miside/miside.html",
       "proxy": true
     },
     {
       "id": 125,
       "title": "Monopoly",
-      "image": "",
+      "image": "../assets/imgs/games/icons/monopoly.jpg",
       "url": "https://html5.gamemonetize.co/rb9b7ctnmy1rjphxzuwlmy8c4b7mw9po/",
       "proxy": true
     },
     {
       "id": 126,
       "title": "Mother 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/mother-3.jpg",
+      "url": "https://orangeify.github.io/OPv4-ROMs/mother-3/index.html",
+      "proxy": false
+    },
+    {
+      "id": 342,
+      "title": "Mouthw",
+      "image": "../assets/imgs/games/icons/mother-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/mother-3/index.html",
       "proxy": false
     },
