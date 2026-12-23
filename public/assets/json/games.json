@@ -825,7 +825,7 @@
       "title": "I Don't Even Know",
       "image": "../assets/imgs/games/icons/i-don't-even-know.png",
       "url": "https://orangeify.github.io/blooket-games/i-don't-even-know/index.html",
-      "proxy": false
+      "proxy": true
     },
     {
       "id": 325,
@@ -1181,7 +1181,7 @@
       "id": 341,
       "title": "MiSide",
       "image": "../assets/imgs/games/icons/miside.png",
-      "url": "https://wasm.rip/files/miside/miside.html",
+      "url": "https://orangeify.github.io/blooket-games/miside/index.html",
       "proxy": true
     },
     {
@@ -1200,10 +1200,10 @@
     },
     {
       "id": 342,
-      "title": "Mouthw",
-      "image": "../assets/imgs/games/icons/mother-3.jpg",
-      "url": "https://orangeify.github.io/OPv4-ROMs/mother-3/index.html",
-      "proxy": false
+      "title": "Mouthwashing",
+      "image": "../assets/imgs/games/icons/mouthwashing.webp",
+      "url": "https://orangeify.github.io/OPv4-ROMs/mouthwashing/index.html",
+      "proxy": true
     },
     {
       "id": 127,
