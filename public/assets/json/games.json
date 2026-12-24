@@ -1244,28 +1244,21 @@
       "id": 346,
       "title": "Oneshot",
       "image": "../assets/imgs/games/icons/oneshot.png",
-      "url": "https://orangeify.github.io/blooket-games/oneshot/index.html",
+      "url": "https://truffled.lol/gamefile/oneshot.html",
       "proxy": true
     },
     {
       "id": 129,
       "title": "Osu!",
-      "image": "",
+      "image": "../assets/imgs/games/icons/osu.png",
       "url": "https://orangeify.github.io/blooket-games/osu!/index.html",
       "proxy": true
     },
     {
       "id": 130,
       "title": "OvO",
-      "image": "",
+      "image": "../assets/imgs/games/icons/ovo.png",
       "url": "https://orangeify.github.io/blooket-games/ovo/index.html",
-      "proxy": true
-    },
-    {
-      "id": 131,
-      "title": "Webosu!",
-      "image": "",
-      "url": "https://webosu.online/",
       "proxy": true
     },
     {
