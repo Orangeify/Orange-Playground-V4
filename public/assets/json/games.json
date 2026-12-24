@@ -1234,6 +1234,20 @@
       "proxy": false
     },
     {
+      "id": 345,
+      "title": "Omori",
+      "image": "../assets/imgs/games/icons/omori.png",
+      "url": "https://orangeify.github.io/blooket-games/omori/index.html",
+      "proxy": true
+    },
+    {
+      "id": 346,
+      "title": "Oneshot",
+      "image": "../assets/imgs/games/icons/oneshot.png",
+      "url": "https://orangeify.github.io/blooket-games/oneshot/index.html",
+      "proxy": true
+    },
+    {
       "id": 129,
       "title": "Osu!",
       "image": "",
