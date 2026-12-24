@@ -881,7 +881,7 @@
       "title": "Johnny Rocketfingers",
       "image": "../assets/imgs/games/icons/johnny-rocketfingers.jpg",
       "url": "https://orangeify.github.io/blooket-games/johnny-rocketfingers/index.html",
-      "proxy": false
+      "proxy": true
     },
     {
       "id": 97,
@@ -1126,7 +1126,7 @@
       "title": "Meatboy",
       "image": "../assets/imgs/games/icons/meatboy.jpg",
       "url": "https://orangeify.github.io/blooket-games/meatboy/index.html",
-      "proxy": false
+      "proxy": true
     },
     {
       "id": 338,
@@ -1208,14 +1208,28 @@
     {
       "id": 127,
       "title": "Murder",
-      "image": "",
-      "url": "https://murder.game-files.crazygames.com/ruffle/murder/1/murder.html?v=1.285",
+      "image": "../assets/imgs/games/icons/murder.jpg",
+      "url": "https://orangeify.github.io/blooket-games/murder/index.html",
+      "proxy": true
+    },
+    {
+      "id": 343,
+      "title": "n-gon",
+      "image": "../assets/imgs/games/icons/n-gon.png",
+      "url": "https://orangeify.github.io/blooket-games/n-gon/index.html",
+      "proxy": true
+    },
+    {
+      "id": 344,
+      "title": "Needy Streamer Overload",
+      "image": "../assets/imgs/games/icons/needy-streamer-overload.png",
+      "url": "https://orangeify.github.io/blooket-games/needy-streamer-overload/index.html",
       "proxy": true
     },
     {
       "id": 128,
       "title": "New Super Mario Bros.",
-      "image": "",
+      "image": "../assets/imgs/games/icons/new-super-mario-bros.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/new-super-mario-bros/index.html",
       "proxy": false
     },
