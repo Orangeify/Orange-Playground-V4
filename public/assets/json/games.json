@@ -1516,28 +1516,28 @@
     {
       "id": 165,
       "title": "Portal",
-      "image": "",
+      "image": "../assets/imgs/games/icons/portal.png",
       "url": "https://play.geforcenow.com/games?game-id=df05c1d5-60a1-4969-a73a-2fef74a8dde8",
       "proxy": true
     },
     {
       "id": 166,
       "title": "Portal 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/portal-2.jpg",
       "url": "https://play.geforcenow.com/games?game-id=749ab5aa-eded-4616-965e-fae5f9b6c7f1",
       "proxy": true
     },
     {
       "id": 167,
       "title": "Portal (Flash)",
-      "image": "",
+      "image": "../assets/imgs/games/icons/portal-flash.jpg",
       "url": "https://orangeify.github.io/blooket-games/portalflash/index.html",
       "proxy": true
     },
     {
       "id": 168,
       "title": "Punch-Out!!",
-      "image": "",
+      "image": "../assets/imgs/games/icons/punch-out.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/punch-out!!/index.html",
       "proxy": false
     },
