@@ -1307,13 +1307,20 @@
       "id": 136,
       "title": "Pizza Tower",
       "image": "../assets/imgs/games/icons/pizza-tower.jpg",
-      "url": "https://orangeify.github.io/pizza-tower-web-port/",
+      "url": "https://orangeify.github.io/blooket-games/pizza-tower/index.html",
+      "proxy": true
+    },
+    {
+      "id": 349,
+      "title": "Plague Inc.",
+      "image": "../assets/imgs/games/icons/plague-inc.png",
+      "url": "https://wasm.rip/files/plauge/index.html",
       "proxy": true
     },
     {
       "id": 137,
       "title": "Plants vs. Zombies",
-      "image": "",
+      "image": "../assets/imgs/games/icons/plants-vs-zombies.png",
       "url": "https://kdata1.com/2024/05/pvz-main54872222/game/iframe.html",
       "proxy": true
     },
