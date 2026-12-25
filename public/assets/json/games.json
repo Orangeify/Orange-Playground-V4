@@ -1327,56 +1327,56 @@
     {
       "id": 138,
       "title": "Pokémon Black",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-black.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-black/index.html",
       "proxy": false
     },
     {
       "id": 139,
       "title": "Pokémon Blue",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-blue.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-blue/index.html",
       "proxy": false
     },
     {
       "id": 140,
       "title": "Pokémon Crystal",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-crystal.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-crystal/index.html",
       "proxy": false
     },
     {
       "id": 141,
       "title": "Pokémon Diamond",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-diamond.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-diamond/index.html",
       "proxy": false
     },
     {
       "id": 142,
       "title": "Pokémon Emerald",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-emerald.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-emerald/index.html",
       "proxy": false
     },
     {
       "id": 143,
       "title": "Pokémon Fire Red",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-fire-red.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-fire-red/index.html",
       "proxy": false
     },
     {
       "id": 144,
       "title": "Pokémon Gold",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-gold.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-gold/index.html",
       "proxy": false
     },
     {
       "id": 145,
       "title": "Pokémon Green",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-green.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-green/index.html",
       "proxy": false
     },
