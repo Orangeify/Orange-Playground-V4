@@ -1264,35 +1264,49 @@
     {
       "id": 132,
       "title": "Papa's Pizzeria",
-      "image": "",
+      "image": "../assets/imgs/games/icons/papa's-pizzaria.jpg",
       "url": "https://orangeify.github.io/blooket-games/papaspizzaria/index.html",
       "proxy": true
     },
     {
       "id": 133,
       "title": "Paper.io 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/paper-io-2.jpg",
       "url": "https://orangeify.github.io/blooket-games/paperio2/index.html",
       "proxy": true
     },
     {
       "id": 134,
       "title": "Paper Mario",
-      "image": "",
+      "image": "../assets/imgs/games/icons/paper-mario.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/paper-mario/index.html",
       "proxy": false
     },
     {
+      "id": 347,
+      "title": "Papers, Please",
+      "image": "../assets/imgs/games/icons/papers-please.png",
+      "url": "https://dashiellbenton.github.io/ports/papersplease/index.html",
+      "proxy": true
+    },
+    {
+      "id": 348,
+      "title": "PEAK",
+      "image": "../assets/imgs/games/icons/peak.png",
+      "url": "https://dashiellbenton.github.io/ports/peak/index.html",
+      "proxy": true
+    },
+    {
       "id": 135,
       "title": "Pixil Art",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pixil-art.jpg",
       "url": "https://www.pixilart.com/draw?ref=home-page++https://www.pixilart.com/draw?ref%3Dhome-page",
       "proxy": true
     },
     {
       "id": 136,
       "title": "Pizza Tower",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pizza-tower.jpg",
       "url": "https://orangeify.github.io/pizza-tower-web-port/",
       "proxy": true
     },
