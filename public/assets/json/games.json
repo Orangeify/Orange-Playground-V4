@@ -1481,35 +1481,35 @@
     {
       "id": 160,
       "title": "Pokémon Snap",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-snap.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-snap/index.html",
       "proxy": false
     },
     {
       "id": 161,
       "title": "Pokémon SoulSilver",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-soulsilver.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-soulsilver/index.html",
       "proxy": false
     },
     {
       "id": 162,
       "title": "Pokémon Stadium",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-stadium.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-stadium/index.html",
       "proxy": false
     },
     {
       "id": 163,
       "title": "Pokémon White",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-white.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-white/index.html",
       "proxy": false
     },
     {
       "id": 164,
       "title": "Pokémon Yellow",
-      "image": "",
+      "image": "../assets/imgs/games/icons/pokemon-yellow.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/pokemon-yellow/index.html",
       "proxy": false
     },
