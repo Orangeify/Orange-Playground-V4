@@ -2081,6 +2081,13 @@
       "proxy": true
     },
     {
+      "id": 358,
+      "title": "Terraria",
+      "image": "../assets/imgs/games/icons/terraria.png",
+      "url": "https://orangeify.github.io/blooket-games/terraria/index.html",
+      "proxy": true
+    },
+    {
       "id": 235,
       "title": "Tetris (Gameboy)",
       "image": "../assets/imgs/games/icons/tetris-gameboy.png",
