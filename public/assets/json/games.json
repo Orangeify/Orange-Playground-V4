@@ -1810,35 +1810,42 @@
     {
       "id": 200,
       "title": "Spend Bill Gates' Money",
-      "image": "",
+      "image": "../assets/imgs/games/icons/spend-bill-gates'-money.png",
       "url": "https://www.spendbillionairemoney.com/",
       "proxy": true
     },
     {
       "id": 201,
       "title": "Spyro the Dragon",
-      "image": "",
+      "image": "../assets/imgs/games/icons/spyro-the-dragon.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/spyro-the-dragon/index.html",
       "proxy": false
     },
     {
+      "id": 355,
+      "title": "Stardew Valley",
+      "image": "../assets/imgs/games/icons/stardew-valley.png",
+      "url": "https://degloved.net/games/public/gms/stardew-valley/index.html",
+      "proxy": true
+    },
+    {
       "id": 202,
       "title": "Star Fox",
-      "image": "",
+      "image": "../assets/imgs/games/icons/star-fox.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/star-fox/index.html",
       "proxy": false
     },
     {
       "id": 203,
       "title": "Star Fox 64",
-      "image": "",
+      "image": "../assets/imgs/games/icons/star-fox-64.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/star-fox-64/index.html",
       "proxy": false
     },
     {
       "id": 204,
       "title": "Stealing the Diamond",
-      "image": "",
+      "image": "../assets/imgs/games/icons/stealing-the-diamond.jpg",
       "url": "https://orangeify.github.io/blooket-games/stealingthediamond/index.html",
       "proxy": true
     },
