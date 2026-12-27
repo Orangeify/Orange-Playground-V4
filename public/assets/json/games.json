@@ -1710,6 +1710,13 @@
       "proxy": false
     },
     {
+      "id": 229,
+      "title": "skribbl.io",
+      "image": "../assets/imgs/games/icons/skribbl-io.jpg",
+      "url": "https://skribbl.io",
+      "proxy": true
+    },
+    {
       "id": 188,
       "title": "Slender Multiplayer",
       "image": "../assets/imgs/games/icons/slender-multiplayer.png",
@@ -1721,6 +1728,13 @@
       "title": "Slender: The Eight Pages",
       "image": "../assets/imgs/games/icons/slender-the-eight-pages.png",
       "url": "https://orangeify.github.io/blooket-games/slender-the-eight-pages/index.html",
+      "proxy": true
+    },
+    {
+      "id": 230,
+      "title": "slither.io",
+      "image": "../assets/imgs/games/icons/slither-io.png",
+      "url": "https://slither.io",
       "proxy": true
     },
     {
@@ -1847,6 +1861,13 @@
       "title": "Stealing the Diamond",
       "image": "../assets/imgs/games/icons/stealing-the-diamond.jpg",
       "url": "https://orangeify.github.io/blooket-games/stealingthediamond/index.html",
+      "proxy": true
+    },
+    {
+      "id": 231,
+      "title": "Stickman Hook",
+      "image": "../assets/imgs/games/icons/stickman-hook.jpg",
+      "url": "https://orangeify.github.io/blooket-games/stickman-hook/index.html",
       "proxy": true
     },
     {
@@ -2023,27 +2044,6 @@
       "image": "",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-smash-bros/index.html",
       "proxy": false
-    },
-    {
-      "id": 229,
-      "title": "skribbl.io",
-      "image": "",
-      "url": "https://skribbl.io",
-      "proxy": true
-    },
-    {
-      "id": 230,
-      "title": "slither.io",
-      "image": "",
-      "url": "https://slither.io",
-      "proxy": true
-    },
-    {
-      "id": 231,
-      "title": "Stickman Hook",
-      "image": "",
-      "url": "https://orangeify.github.io/blooket-games/stickman-hook/index.html",
-      "proxy": true
     },
     {
       "id": 232,
