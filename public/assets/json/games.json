@@ -1964,35 +1964,35 @@
     {
       "id": 215,
       "title": "Super Mario 64",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-64.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-64/index.html",
       "proxy": false
     },
     {
       "id": 216,
       "title": "Super Mario Advance",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-advance.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-advance/index.html",
       "proxy": false
     },
     {
       "id": 217,
       "title": "Super Mario Advance 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-advance-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-advance-2/index.html",
       "proxy": false
     },
     {
       "id": 218,
       "title": "Super Mario Advance 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-advance-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-advance-3/index.html",
       "proxy": false
     },
     {
       "id": 219,
       "title": "Super Mario Advance 4",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-advance-4.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-advance-4/index.html",
       "proxy": false
     },
