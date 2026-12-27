@@ -2083,21 +2083,21 @@
     {
       "id": 235,
       "title": "Tetris (Gameboy)",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tetris-gameboy.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/tetpnc-gb/index.html",
       "proxy": false
     },
     {
       "id": 302,
       "title": "Tetris (NES)",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tetris-nes.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/tetpnc-nes/index.html",
       "proxy": false
     },
     {
       "id": 236,
       "title": "Tetr.io",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tetr-io.jpg",
       "url": "https://tetr.io",
       "proxy": true
     },
