@@ -2111,28 +2111,28 @@
     {
       "id": 237,
       "title": "The Backrooms",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-backrooms.jpg",
       "url": "https://backroomsgame.io/game/backrooms/",
       "proxy": true
     },
     {
       "id": 238,
       "title": "The Binding of Isaac",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-binding-of-isaac.jpg",
       "url": "https://script.google.com/macros/s/AKfycbzszaqnOOQIbZdFgKWgCpXwc9P6D-Vkm4IdMAs_taPJ8RTIM5TrNPwX68MKjhQfOnz7og/exec",
       "proxy": true
     },
     {
       "id": 239,
       "title": "The Evolution of Trust",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-evolution-of-trust.jpg",
       "url": "https://ncase.me/trust/",
       "proxy": true
     },
     {
       "id": 240,
       "title": "The Impossible Game",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-impossible-game.jpg",
       "url": "https://the-impossible-game.game-files.crazygames.com/ruffle/theimpossiblegame.html?v=1.286",
       "proxy": true
     },
