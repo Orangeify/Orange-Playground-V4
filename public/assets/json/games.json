@@ -1915,21 +1915,21 @@
     {
       "id": 210,
       "title": "Subway Surfers",
-      "image": "",
+      "image": "../assets/imgs/games/icons/subway-surfers.jpg",
       "url": "https://orangeify.github.io/blooket-games/subway-surfers/index.html",
       "proxy": true
     },
     {
       "id": 211,
       "title": "Sugar, Sugar",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sugar-sugar.png",
       "url": "https://sugar-sugar.game-files.crazygames.com/ruffle/sugarsugar.html?v=1.286",
       "proxy": true
     },
     {
       "id": 212,
       "title": "Sugar, Sugar 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sugar-sugar-2.png",
       "url": "https://sugar-sugar-2.game-files.crazygames.com/ruffle/sugarsugar2.html?v=1.286",
       "proxy": true
     },
