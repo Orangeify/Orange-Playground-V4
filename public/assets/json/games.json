@@ -2139,36 +2139,36 @@
     {
       "id": 241,
       "title": "The Impossible Quiz",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-impossible-quiz.png",
       "url": "https://orangeify.github.io/blooket-games/impossiblequiz/index.html",
       "proxy": true
     },
     {
       "id": 242,
       "title": "The Impossible Quiz 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-impossible-quiz-2.png",
       "url": "https://orangeify.github.io/blooket-games/impossiblequiz2/index.html",
       "proxy": true
     },
     {
       "id": 243,
       "title": "The Impossible Quiz Book (Ch. 1)",
-      "image": "",
-      "url": "https://theimpossiblequiz.info/games/quizbook1.html",
+      "image": "../assets/imgs/games/icons/the-impossible-quiz-book-1.png",
+      "url": "https://orangeify.github.io/blooket-games/impossiblequizbook/chapter-1/index.html",
       "proxy": true
     },
     {
       "id": 244,
       "title": "The Impossible Quiz Book (Ch. 2)",
-      "image": "",
-      "url": "https://theimpossiblequiz.info/games/quizbook2.html",
+      "image": "../assets/imgs/games/icons/the-impossible-quiz-book-2.png",
+      "url": "https://orangeify.github.io/blooket-games/impossiblequizbook/chapter-2/index.html",
       "proxy": true
     },
     {
       "id": 245,
       "title": "The Impossible Quiz Book (Ch. 3)",
-      "image": "",
-      "url": "https://theimpossiblequiz.info/games/quizbook3.html",
+      "image": "../assets/imgs/games/icons/the-impossible-quiz-book-3.jpg",
+      "url": "https://orangeify.github.io/blooket-games/impossiblequizbook/chapter-3/index.html",
       "proxy": true
     },
     {
