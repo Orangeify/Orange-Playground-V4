@@ -1852,42 +1852,42 @@
     {
       "id": 205,
       "title": "Street Fighter",
-      "image": "",
+      "image": "../assets/imgs/games/icons/street-fighter.webp",
       "url": "https://orangeify.github.io/OPv4-ROMs/street-fighter/index.html",
       "proxy": false
     },
     {
       "id": 206,
       "title": "Street Fighter II",
-      "image": "",
+      "image": "../assets/imgs/games/icons/street-fighter-ii.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/street-fighter-II/index.html",
       "proxy": false
     },
     {
       "id": 207,
       "title": "Street Fighter III",
-      "image": "",
+      "image": "../assets/imgs/games/icons/street-fighter-iii.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/street-fighter-III/index.html",
       "proxy": false
     },
     {
       "id": 208,
       "title": "Streets of Rage",
-      "image": "",
+      "image": "../assets/imgs/games/icons/streets-of-rage.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/streets-of-rage/index.html",
       "proxy": false
     },
     {
       "id": 209,
       "title": "Streets of Rage 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/streets-of-rage-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/streets-of-rage-2/index.html",
       "proxy": false
     },
     {
       "id": 299,
       "title": "Streets of Rage 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/streets-of-rage-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/streets-of-rage-3/index.html",
       "proxy": false
     },
