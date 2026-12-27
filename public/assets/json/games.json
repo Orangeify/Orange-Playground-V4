@@ -2062,21 +2062,21 @@
     {
       "id": 232,
       "title": "Tanuki Sunet",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tanuki-sunset.jpg",
       "url": "https://orangeify.github.io/blooket-games/tanuki-sunset/index.html",
       "proxy": true
     },
     {
       "id": 233,
       "title": "Team Fortress 2",
-      "image": "",
-      "url": "https://play.geforcenow.com/games?game-id=40512534-ad27-4a12-afa7-6fc412288072",
+      "image": "../assets/imgs/games/icons/team-fortress-2.jpg",
+      "url": "https://orangeify.github.io/blooket-games/team-fortress-2/index.html",
       "proxy": true
     },
     {
       "id": 234,
       "title": "Temple Run 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/temple-run-2.jpg",
       "url": "https://orangeify.github.io/blooket-games/temple-run-2/index.html",
       "proxy": true
     },
