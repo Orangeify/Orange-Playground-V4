@@ -1549,37 +1549,51 @@
       "proxy": true
     },
     {
+      "id": 350,
+      "title": "Raft",
+      "image": "../assets/imgs/games/icons/raft.png",
+      "url": "https://orangeify.github.io/blooket-games/raft/index.html",
+      "proxy": true
+    },
+    {
       "id": 170,
       "title": "Rainbow Stacker",
-      "image": "",
+      "image": "../assets/imgs/games/icons/rainbow-stacker.jpg",
       "url": "https://www.cbc.ca/gaming/play/rainbow_stacker",
+      "proxy": true
+    },
+    {
+      "id": 290,
+      "title": "R.E.P.O.",
+      "image": "../assets/imgs/games/icons/repo.jpg",
+      "url": "https://orangeify.github.io/blooket-games/repo/index.html",
       "proxy": true
     },
     {
       "id": 171,
       "title": "Resident Evil",
-      "image": "",
+      "image": "../assets/imgs/games/icons/resident-evil.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/resident-evil/index.html",
       "proxy": false
     },
     {
       "id": 172,
       "title": "Retro Bowl",
-      "image": "",
+      "image": "../assets/imgs/games/icons/retro-bowl.png",
       "url": "https://orangeify.github.io/blooket-games/retro-bowl/index.html",
       "proxy": true
     },
     {
       "id": 298,
       "title": "Rhythm Heaven",
-      "image": "",
+      "image": "../assets/imgs/games/icons/rhythm-heaven.PNG",
       "url": "https://orangeify.github.io/OPv4-ROMs/rhythm-heaven/index.html",
       "proxy": false
     },
     {
       "id": 173,
       "title": "Rhythm Tengoku",
-      "image": "",
+      "image": "../assets/imgs/games/icons/rhythm-tengoku.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/rhythm-tengoku/index.html",
       "proxy": false
     },
@@ -2415,13 +2429,6 @@
       "image": "",
       "url": "https://orangeify.github.io/OPv4-ROMs/yoshi's-story/index.html",
       "proxy": false
-    },
-    {
-      "id": 290,
-      "title": "R.E.P.O.",
-      "image": "",
-      "url": "",
-      "proxy": true
     }
   ]
 }
