@@ -2041,21 +2041,21 @@
     {
       "id": 226,
       "title": "Super Mario RPG",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-rpg.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-rpg/index.html",
       "proxy": false
     },
     {
       "id": 227,
       "title": "Super Mario World",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-world.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-world/index.html",
       "proxy": false
     },
     {
       "id": 228,
       "title": "Super Smash Bros.",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-smash-bros.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-smash-bros/index.html",
       "proxy": false
     },
