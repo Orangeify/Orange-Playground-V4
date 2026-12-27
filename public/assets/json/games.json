@@ -1682,23 +1682,30 @@
       "proxy": true
     },
     {
+      "id": 352,
+      "title": "SCP: Containment Breach",
+      "image": "../assets/imgs/games/icons/scp-containment-breach.png",
+      "url": "https://orangeify.github.io/blooket-games/scp-containment-breach/index.html",
+      "proxy": true
+    },
+    {
       "id": 185,
       "title": "Scrabble",
-      "image": "",
+      "image": "../assets/imgs/games/icons/scrabble.jpg",
       "url": "https://playscrabble.com/",
       "proxy": true
     },
     {
       "id": 186,
       "title": "Shell Shockers",
-      "image": "",
+      "image": "../assets/imgs/games/icons/shell-shockers.jpg",
       "url": "https://orangeify.github.io/blooket-games/shellshockers/index.html",
       "proxy": true
     },
     {
       "id": 187,
       "title": "Shoot Out Reloaded",
-      "image": "",
+      "image": "../assets/imgs/games/icons/shoot-out-reloaded.png",
       "url": "https://games.construct.net/53185/latest",
       "proxy": true
     },
