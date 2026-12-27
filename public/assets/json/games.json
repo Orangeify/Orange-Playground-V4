@@ -1761,42 +1761,49 @@
     {
       "id": 194,
       "title": "Solitaire",
-      "image": "",
+      "image": "../assets/imgs/games/icons/solitaire.png",
       "url": "https://orangeify.github.io/blooket-games/solitaire/index.html",
       "proxy": true
     },
     {
       "id": 195,
       "title": "Sonic & Knuckles",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sonic-&-knuckles.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/sonic-&-knuckles/index.html",
       "proxy": false
     },
     {
       "id": 196,
       "title": "Sonic CD",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sonic-cd.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/sonic-cd/index.html",
+      "proxy": false
+    },
+    {
+      "id": 354,
+      "title": "Sonic Mania",
+      "image": "../assets/imgs/games/icons/sonic-mania.png",
+      "url": "https://orangeify.github.io/blooket-games/sonic-mania/index.html",
       "proxy": false
     },
     {
       "id": 197,
       "title": "Sonic the Hedgehog",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sonic-the-hedgehog.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/sonic-the-hedgehog/index.html",
       "proxy": false
     },
     {
       "id": 198,
       "title": "Sonic the Hedgehog 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sonic-the-hedgehog-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/sonic-the-hedgehog-2/index.html",
       "proxy": false
     },
     {
       "id": 199,
       "title": "Sonic the Hedgehog 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sonic-the-hedgehog-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/sonic-the-hedgehog-3/index.html",
       "proxy": false
     },
