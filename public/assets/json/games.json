@@ -1936,8 +1936,22 @@
     {
       "id": 213,
       "title": "Suika Game",
-      "image": "",
+      "image": "../assets/imgs/games/icons/suika-game.png",
       "url": "https://suikagame.com/",
+      "proxy": true
+    },
+    {
+      "id": 356,
+      "title": "Superflight",
+      "image": "../assets/imgs/games/icons/superflight.webp",
+      "url": "https://squidward5.github.io/superflight-webport/",
+      "proxy": true
+    },
+    {
+      "id": 357,
+      "title": "Superhot",
+      "image": "../assets/imgs/games/icons/superhot.png",
+      "url": "https://orangeify.github.io/blooket-games/superhot/index.html",
       "proxy": true
     },
     {
