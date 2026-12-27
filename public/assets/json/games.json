@@ -1707,47 +1707,54 @@
       "title": "Shoot Out Reloaded",
       "image": "../assets/imgs/games/icons/shoot-out-reloaded.png",
       "url": "https://games.construct.net/53185/latest",
-      "proxy": true
+      "proxy": false
     },
     {
       "id": 188,
       "title": "Slender Multiplayer",
-      "image": "",
+      "image": "../assets/imgs/games/icons/slender-multiplayer.png",
       "url": "https://games.construct.net/6059/latest",
+      "proxy": false
+    },
+    {
+      "id": 353,
+      "title": "Slender: The Eight Pages",
+      "image": "../assets/imgs/games/icons/slender-the-eight-pages.png",
+      "url": "https://orangeify.github.io/blooket-games/slender-the-eight-pages/index.html",
       "proxy": true
     },
     {
       "id": 189,
       "title": "Slope",
-      "image": "",
+      "image": "../assets/imgs/games/icons/slope.png",
       "url": "https://orangeify.github.io/blooket-games/slope/index.html",
       "proxy": true
     },
     {
       "id": 190,
       "title": "Snake",
-      "image": "",
+      "image": "../assets/imgs/games/icons/snake.png",
       "url": "https://snak.ee/google-snake-new/index.html",
       "proxy": true
     },
     {
       "id": 191,
       "title": "Snowball.io",
-      "image": "",
+      "image": "../assets/imgs/games/icons/snowball-io.jpg",
       "url": "https://snowball-io.io/",
       "proxy": true
     },
     {
       "id": 192,
       "title": "Snow Rider 3D",
-      "image": "",
+      "image": "../assets/imgs/games/icons/snow-rider-3d.jpg",
       "url": "https://orangeify.github.io/blooket-games/snowrider3d/index.html",
       "proxy": true
     },
     {
       "id": 193,
       "title": "Solar Smash",
-      "image": "",
+      "image": "../assets/imgs/games/icons/solar-smash.jpg",
       "url": "https://3245030328269184761.playables.usercontent.goog/v/assets/index.html#flags=%7B%22enableServiceWorker%22%3Afalse%7D&origin=https%3A%2F%2Fwww.youtube.com",
       "proxy": true
     },
