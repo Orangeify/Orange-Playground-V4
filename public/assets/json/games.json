@@ -1999,42 +1999,42 @@
     {
       "id": 220,
       "title": "Super Mario Bros.",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-bros.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-bros/index.html",
       "proxy": false
     },
     {
       "id": 221,
       "title": "Super Mario Bros. 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-bros-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-bros-2/index.html",
       "proxy": false
     },
     {
       "id": 222,
       "title": "Super Mario Bros. 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-bros-3.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-bros-3/index.html",
       "proxy": false
     },
     {
       "id": 223,
       "title": "Super Mario Kart",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-kart.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-kart/index.html",
       "proxy": false
     },
     {
       "id": 224,
       "title": "Super Mario Land",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-land.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-land/index.html",
       "proxy": false
     },
     {
       "id": 225,
       "title": "Super Mario Land 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/super-mario-land-2.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/super-mario-land-2/index.html",
       "proxy": false
     },
