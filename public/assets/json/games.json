@@ -1649,28 +1649,35 @@
     {
       "id": 181,
       "title": "Roblox",
-      "image": "",
-      "url": "https://orangeify.github.io/blooket-games/roblox/index.html",
+      "image": "../assets/imgs/games/icons/roblox.jpg",
+      "url": "https://nowgg.fun/apps/a/19900/b.html",
+      "proxy": true
+    },
+    {
+      "id": 351,
+      "title": "Rocket League",
+      "image": "../assets/imgs/games/icons/rocket-league.png",
+      "url": "https://squidward5.github.io/rl-webport/",
       "proxy": true
     },
     {
       "id": 182,
       "title": "Run 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/run-3.jpg",
       "url": "https://orangeify.github.io/blooket-games/run3/index.html",
       "proxy": true
     },
     {
       "id": 183,
       "title": "Sandtrix",
-      "image": "",
+      "image": "../assets/imgs/games/icons/sandtrix.gif",
       "url": "https://www.crazygames.com/embed/sandtrix",
       "proxy": true
     },
     {
       "id": 184,
       "title": "Scary Maze",
-      "image": "",
+      "image": "../assets/imgs/games/icons/scary-maze.jpg",
       "url": "https://scary-maze.game-files.crazygames.com/ruffle/scary-maze/1/scary-maze-game.html?v=1.305",
       "proxy": true
     },
