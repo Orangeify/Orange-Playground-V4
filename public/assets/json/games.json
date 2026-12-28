@@ -2487,16 +2487,23 @@
       "proxy": true
     },
     {
+      "id": 363,
+      "title": "Webfishing",
+      "image": "../assets/imgs/games/icons/webfishing.png",
+      "url": "https://orangeify.github.io/blooket-games/webfishing/index.html",
+      "proxy": true
+    },
+    {
       "id": 283,
       "title": "Wonders of Street View",
-      "image": "",
+      "image": "../assets/imgs/games/icons/wonders-of-street-view.png",
       "url": "https://neal.fun/wonders-of-street-view/",
       "proxy": true
     },
     {
       "id": 284,
       "title": "Wordle",
-      "image": "",
+      "image": "../assets/imgs/games/icons/wordle.jpg",
       "url": "https://orangeify.github.io/blooket-games/wordle/index.html",
       "proxy": true
     },
