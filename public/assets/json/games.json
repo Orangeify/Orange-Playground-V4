@@ -2181,14 +2181,14 @@
     {
       "id": 247,
       "title": "The Legend of Zelda",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz/index.html",
       "proxy": false
     },
     {
       "id": 303,
       "title": "The Legend of Zelda II: The Adventure of Link",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz-II-the-adventure-of-link.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-II-the-adventure-of-link/index.html",
       "proxy": false
     },
