@@ -142,6 +142,20 @@
       "proxy": true
     },
     {
+      "id": 367,
+      "title": "BeatBlock",
+      "image": "../assets/imgs/games/icons/beatblock.png",
+      "url": "https://wasm.rip/files/beatblock/index.html",
+      "proxy": true
+    },
+    {
+      "id": 366,
+      "title": "Bendy and the Ink Machine",
+      "image": "../assets/imgs/games/icons/bendy-and-the-ink-machine.png",
+      "url": "https://orangeify.github.io/blooket-games/bendy-and-the-ink-machine/index.html",
+      "proxy": true
+    },
+    {
       "id": 16,
       "title": "BitLife",
       "image": "../assets/imgs/games/icons/bitlife.jpg",
