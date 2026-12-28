@@ -2391,8 +2391,15 @@
     {
       "id": 271,
       "title": "Uno Online",
-      "image": "",
-      "url": "https://playonline.vercel.app/",
+      "image": "../assets/imgs/games/icons/uno.jpg",
+      "url": "https://frogiesarcade.net/7f5m14/171y8v/jdijnjqv/kg1x967w/aHR0cHM6Ly9idWRkeWJvYXJkZ2FtZXMuY29tL3Vubw",
+      "proxy": true
+    },
+    {
+      "id": 362,
+      "title": "Untitled Goose Game",
+      "image": "../assets/imgs/games/icons/untitled-goose-game.png",
+      "url": "https://orangeify.github.io/blooket-games/untitled-goose-game/index.html",
       "proxy": true
     },
     {
