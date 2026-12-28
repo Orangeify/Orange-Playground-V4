@@ -2202,21 +2202,21 @@
     {
       "id": 304,
       "title": "The Legend of Zelda: A Link to the Past & Four Swords",
-      "image": "..",
+      "image": "../assets/imgs/games/icons/tloz-four-swords.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-four-swords/index.html",
       "proxy": false
     },
     {
       "id": 249,
       "title": "The Legend of Zelda: Link's Awakening",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz-link's-awakening.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-link's-awakening/index.html",
       "proxy": false
     },
     {
       "id": 250,
       "title": "The Legend of Zelda: Majora's Mask",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz-majora's-mask.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-majora's-mask/index.html",
       "proxy": false
     },
