@@ -2307,21 +2307,21 @@
     {
       "id": 261,
       "title": "This is Sand",
-      "image": "",
+      "image": "../assets/imgs/games/icons/this-is-sand.jpg",
       "url": "https://thisissand.com/",
       "proxy": true
     },
     {
       "id": 262,
       "title": "This is the Only Level",
-      "image": "",
+      "image": "../assets/imgs/games/icons/this-is-the-only-level.gif",
       "url": "https://orangeify.github.io/blooket-games/thisistheonlylevel/index.html",
       "proxy": true
     },
     {
       "id": 263,
       "title": "Throw a Potato",
-      "image": "",
+      "image": "../assets/imgs/games/icons/throw-a-potato.jpg",
       "url": "https://games.construct.net/27703/latest",
       "proxy": true
     },
