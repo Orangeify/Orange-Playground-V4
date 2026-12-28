@@ -2378,14 +2378,14 @@
       "id": 269,
       "title": "Ultrakill",
       "image": "../assets/imgs/games/icons/ultrakill.jpg",
-      "url": "https://orangeify.github.io/ultrakill-web/",
+      "url": "https://orangeify.github.io/blooket-games/ultrakill/index.html",
       "proxy": true
     },
     {
       "id": 270,
       "title": "Undertale",
-      "image": "",
-      "url": "https://turbowarp.org/791527350/embed",
+      "image": "../assets/imgs/games/icons/undertale.png",
+      "url": "https://tobyatschool.neocities.org/#undertale",
       "proxy": true
     },
     {
