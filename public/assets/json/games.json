@@ -2256,6 +2256,13 @@
       "proxy": true
     },
     {
+      "id": 359,
+      "title": "The Stanley Parable: Ultra Deluxe",
+      "image": "../assets/imgs/games/icons/the-stanley-parable.webp",
+      "url": "https://orangeify.github.io/blooket-games/the-stanley-parable/index.html",
+      "proxy": true
+    },
+    {
       "id": 256,
       "title": "The Password Game",
       "image": "../assets/imgs/games/icons/the-password-game.png",
