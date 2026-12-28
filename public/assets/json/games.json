@@ -177,6 +177,13 @@
       "proxy": true
     },
     {
+      "id": 365,
+      "title": "Bloons TD 6",
+      "image": "../assets/imgs/games/icons/bloons-td-6.png",
+      "url": "https://somerandomfella.github.io/portsandrips/btd6/index.html",
+      "proxy": true
+    },
+    {
       "id": 20,
       "title": "Bloons TD Battles",
       "image": "../assets/imgs/games/icons/bloons-td-battles.png",
