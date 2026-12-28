@@ -2363,7 +2363,7 @@
     {
       "id": 267,
       "title": "Tunnel Rush",
-      "image": ".",
+      "image": "../assets/imgs/games/icons/tunnel-rush.png",
       "url": "https://orangeify.github.io/blooket-games/tunnel-rush/index.html",
       "proxy": true
     },
