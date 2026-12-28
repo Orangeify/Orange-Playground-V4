@@ -2326,6 +2326,20 @@
       "proxy": true
     },
     {
+      "id": 362,
+      "title": "Toasterball",
+      "image": "../assets/imgs/games/icons/tabs.png",
+      "url": "https://orangeify.github.io/blooket-games/tabs/index.html",
+      "proxy": true
+    },
+    {
+      "id": 361,
+      "title": "Totally Accurate Battle Simulator",
+      "image": "../assets/imgs/games/icons/tabs.png",
+      "url": "https://orangeify.github.io/blooket-games/tabs/index.html",
+      "proxy": true
+    },
+    {
       "id": 264,
       "title": "Trivia Crack",
       "image": "",
