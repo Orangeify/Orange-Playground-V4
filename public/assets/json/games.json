@@ -2223,21 +2223,21 @@
     {
       "id": 251,
       "title": "The Legend of Zelda: Ocarina of Time",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz-ocarina-of-time.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-ocarina-of-time/index.html",
       "proxy": false
     },
     {
       "id": 252,
       "title": "The Legend of Zelda: Oracle of Ages",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz-oracle-of-ages.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-oracle-of-ages/index.html",
       "proxy": false
     },
     {
       "id": 253,
       "title": "The Legend of Zelda: Oracle of Seasons",
-      "image": "",
+      "image": "../assets/imgs/games/icons/tloz-oracle-of-seasons.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/tloz-oracle-of-seasons/index.html",
       "proxy": false
     },
