@@ -2251,14 +2251,14 @@
     {
       "id": 255,
       "title": "The Owner is Dead",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-owner-is-dead.jpg",
       "url": "https://www.crazygames.com/embed/the-owner-is-dead",
       "proxy": true
     },
     {
       "id": 256,
       "title": "The Password Game",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-password-game.png",
       "url": "https://neal.fun/password-game/",
       "proxy": true
     },
