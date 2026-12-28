@@ -2272,14 +2272,14 @@
     {
       "id": 257,
       "title": "The World's Easyest Game",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-world's-easyest-game.jpg",
       "url": "https://the-world-s-easyest-game.game-files.crazygames.com/ruffle/theworldseasyestgameb.html?v=1.282",
       "proxy": true
     },
     {
       "id": 258,
       "title": "The World's Hardest Game",
-      "image": "",
+      "image": "../assets/imgs/games/icons/the-world's-hardest-game.png",
       "url": "https://orangeify.github.io/blooket-games/worlds-hardest-game/index.html",
       "proxy": true
     },
