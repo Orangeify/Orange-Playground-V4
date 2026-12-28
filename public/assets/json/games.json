@@ -2328,8 +2328,8 @@
     {
       "id": 362,
       "title": "Toasterball",
-      "image": "../assets/imgs/games/icons/tabs.png",
-      "url": "https://orangeify.github.io/blooket-games/tabs/index.html",
+      "image": "../assets/imgs/games/icons/toasterball.webp",
+      "url": "https://dashiellbenton.github.io/ports/toasterball/index.html",
       "proxy": true
     },
     {
@@ -2342,21 +2342,21 @@
     {
       "id": 264,
       "title": "Trivia Crack",
-      "image": "",
+      "image": "../assets/imgs/games/icons/trivia-crack.png",
       "url": "https://h5.applook.io/g/trivia-crack/",
       "proxy": true
     },
     {
       "id": 265,
       "title": "Trollface Quest",
-      "image": "",
+      "image": "../assets/imgs/games/icons/trollface-quest.jpg",
       "url": "https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/trollface-quest.swf&w=640&h=480&warnsupport=true",
       "proxy": true
     },
     {
       "id": 266,
       "title": "Trollface Quest 2",
-      "image": "",
+      "image": "../assets/imgs/games/icons/trollface-quest-2.jpg",
       "url": "https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/trollquest2.swf&w=800&h=600&warnsupport=true",
       "proxy": true
     },
