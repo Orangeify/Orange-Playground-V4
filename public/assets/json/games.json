@@ -2405,21 +2405,21 @@
     {
       "id": 272,
       "title": "Vex",
-      "image": "",
-      "url": "https://play.gamepix.com/vex-1/embed?sid=e4515",
+      "image": "../assets/imgs/games/icons/vex.jpg",
+      "url": "https://orangeify.github.io/blooket-games/vex/index.html",
       "proxy": true
     },
     {
       "id": 273,
       "title": "Vex 2",
-      "image": "",
-      "url": "https://unblocked-games.org/games/vex-2/",
+      "image": "../assets/imgs/games/icons/vex-2.jpg",
+      "url": "https://orangeify.github.io/blooket-games/vex2/index.html",
       "proxy": true
     },
     {
       "id": 274,
       "title": "Vex 3",
-      "image": "",
+      "image": "../assets/imgs/games/icons/vex-3.jpg",
       "url": "https://orangeify.github.io/blooket-games/vex3/index.html",
       "proxy": true
     },
