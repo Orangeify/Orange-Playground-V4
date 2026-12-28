@@ -71,6 +71,13 @@
       "proxy": true
     },
     {
+      "id": 368,
+      "title": "Ages of Conflict",
+      "image": "../assets/imgs/games/icons/ages-of-conflict.png",
+      "url": "https://somerandomfella.github.io/portsandrips/AgesOfConflict/index.html",
+      "proxy": true
+    },
+    {
       "id": 9,
       "title": "Alien Hominid",
       "image": "../assets/imgs/games/icons/alien-hominid.jpg",
@@ -356,6 +363,13 @@
       "title": "Clover Pit",
       "image": "../assets/imgs/games/icons/clover-pit.jpg",
       "url": "https://orangeify.github.io/blooket-games/clover-pit/index.html",
+      "proxy": true
+    },
+    {
+      "id": 370,
+      "title": "Cluster Truck",
+      "image": "../assets/imgs/games/icons/cluster-truck.jpg",
+      "url": "https://orangeify.github.io/blooket-games/cluster-truck/index.html",
       "proxy": true
     },
     {
@@ -832,6 +846,13 @@
       "title": "Hollow Knight: Silksong",
       "image": "../assets/imgs/games/icons/hollow-knight-silksong.webp",
       "url": "https://orangeify.github.io/blooket-games/hollow-knight-silksong/index.html",
+      "proxy": true
+    },
+    {
+      "id": 369,
+      "title": "How to Fish",
+      "image": "../assets/imgs/games/icons/how-to-fish.webp",
+      "url": "https://wasm.rip/files/HowToFish/HowToFish.html",
       "proxy": true
     },
     {
