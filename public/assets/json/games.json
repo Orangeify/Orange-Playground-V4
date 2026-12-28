@@ -2475,14 +2475,14 @@
     {
       "id": 305,
       "title": "WarioWare Twisted",
-      "image": "",
+      "image": "../assets/imgs/games/icons/warioware-twisted.webp",
       "url": "https://orangeify.github.io/OPv4-ROMs/warioware-twisted/index.html",
       "proxy": false
     },
     {
       "id": 282,
       "title": "We Become What We Behold",
-      "image": "",
+      "image": "../assets/imgs/games/icons/we-become-what-we-behold.jpg",
       "url": "https://webecomewhatwebehold.io/game/webecomewhatwebehold/",
       "proxy": true
     },
