@@ -2454,21 +2454,21 @@
     {
       "id": 279,
       "title": "Wario Land (Super Mario Land 3)",
-      "image": "",
+      "image": "../assets/imgs/games/icons/wario-land.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/wario-land/index.html",
       "proxy": false
     },
     {
       "id": 280,
       "title": "Warioware Inc. Mega Microgame$",
-      "image": "",
+      "image": "../assets/imgs/games/icons/warioware.png",
       "url": "https://orangeify.github.io/OPv4-ROMs/warioware-inc/index.html",
       "proxy": false
     },
     {
       "id": 281,
       "title": "Warioware Touched!",
-      "image": "",
+      "image": "../assets/imgs/games/icons/warioware-touched.jpg",
       "url": "https://orangeify.github.io/OPv4-ROMs/warioware-touched/index.html",
       "proxy": false
     },
