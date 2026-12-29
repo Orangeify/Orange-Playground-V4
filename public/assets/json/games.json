@@ -8,6 +8,13 @@
       "proxy": true
     },
     {
+      "id": 2,
+      "title": "Surprise Me!",
+      "image": "../assets/imgs/games/icons/surprise-me.gif",
+      "url": "https://discord.gg/wx3rzuEBRn",
+      "proxy": true
+    },
+    {
       "id": 3,
       "title": "1v1.LOL",
       "image": "../assets/imgs/games/icons/1v1lol.jpg",
