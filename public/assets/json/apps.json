@@ -3,36 +3,29 @@
     {
       "id": 1,
       "title": "Addicting Games",
-      "image": "",
+      "image": "../assets/imgs/apps/addicting-games.webp",
       "url": "https://www.addictinggames.com/",
       "proxy": true
     },
     {
       "id": 2,
       "title": "Amazon",
-      "image": "",
+      "image": "../assets/imgs/apps/amazon.png",
       "url": "https://www.amazon.com/",
       "proxy": true
     },
     {
       "id": 3,
       "title": "Amazon Luna",
-      "image": "",
+      "image": "../assets/imgs/apps/amazon-luna.jpg",
       "url": "https://luna.amazon.com/home",
-      "proxy": true
-    },
-    {
-      "id": 4,
-      "title": "Anicrush",
-      "image": "",
-      "url": "https://anicrush.to/",
       "proxy": true
     },
     {
       "id": 5,
       "title": "Android",
-      "image": "",
-      "url": "https://appetize.io/embed/b_vfyableb3rimkjc4gfht7aqrn4?appearance=light&centered=both&device=pixel8&deviceColor=black&launchUrl=exp://u.expo.dev/933fd9c0-1666-11e7-afca-d980795c5824?runtime-version%3Dexposdk%253A52.0.0%26channel-name%3Dproduction%26snack-channel%3DMGCFfvM2i3&orientation=portrait&params=%7B%22EXDevMenuDisableAutoLaunch%22:true,%22EXKernelDisableNuxDefaultsKey%22:true%7D&scale=auto",
+      "image": "../assets/imgs/apps/android.png",
+      "url": "https://nowgg.fun/apps/uncube/7074/now.html",
       "proxy": true
     },
     {
