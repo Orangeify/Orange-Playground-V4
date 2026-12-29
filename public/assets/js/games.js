@@ -89,19 +89,54 @@ function handleSurpriseCardClick(img) {
   SURPRISE_IN_PROGRESS = true;
   img.src = "assets/imgs/games/icons/loading-surprise.gif";
 
+  const sound = SURPRISE_SOUNDS[Math.floor(Math.random() * SURPRISE_SOUNDS.length)];
+  const audio = new Audio("assets/codename/" + sound.file);
+  let audioFinished = false;
+  let animationFinished = false;
+  let navigated = false;
+
   const navigate = () => {
+    if (navigated) return;
+    navigated = true;
     window.skipNextLeaveSitePrompt();
     window.location.href = href;
   };
-  const loader = document.querySelector(".loader");
-  if (!loader) {
-    navigate();
-    return;
-  }
+  const maybeNavigate = () => {
+    if (audioFinished && animationFinished) navigate();
+  };
+  const finishAudio = () => {
+    audioFinished = true;
+    maybeNavigate();
+  };
+  let audioFailureReported = false;
+  const failAudio = error => {
+    if (!audioFailureReported) {
+      console.error("Could not play Surprise Me sound:", error || audio.error);
+      audioFailureReported = true;
+    }
+    finishAudio();
+  };
 
-  loader.classList.remove("loader--hidden");
-  loader.classList.add("loader--surprise");
-  loader.addEventListener("animationend", navigate, { once: true });
+  audio.addEventListener("ended", finishAudio, { once: true });
+  audio.addEventListener("error", failAudio, { once: true });
+  const playPromise = audio.play();
+  if (playPromise) playPromise.catch(failAudio);
+
+  const loader = document.querySelector(".loader");
+  window.setTimeout(() => {
+    if (!loader) {
+      animationFinished = true;
+      maybeNavigate();
+      return;
+    }
+
+    loader.classList.remove("loader--hidden");
+    loader.classList.add("loader--surprise");
+    loader.addEventListener("animationend", () => {
+      animationFinished = true;
+      maybeNavigate();
+    }, { once: true });
+  }, sound.delay || 0);
 }
 
 function createCardElement(card) {
@@ -218,6 +253,18 @@ let CURRENT_LIBRARY = null;
 let LUMIN_SCRIPT_LOADED = false;
 let ORANGE_PLAYGROUND_CARDS = [];
 let SURPRISE_IN_PROGRESS = false;
+const SURPRISE_SOUNDS = [
+  { file: "mario-kart-wii-item-box.mp3", delay: 3500 },
+  { file: "rando_sb3.mp3", delay: 1000 },
+  { file: "spinning-wheel.mp3", delay: 9300 },
+  { file: "element-of-surprise.mp3", delay: 1500 },
+  { file: "botw-item-get_mPXiBPt.mp3", delay: 1000 },
+  { file: "oneshot-get-item.mp3", delay: 1000 },
+  { file: "dry-fart.mp3" },
+  { file: "wheel-of-fortune.mp3" },
+  { file: "windows-2000-tada-sound-effect.mp3" },
+  { file: "not-found/not-found/tetris-clear.mp3" }
+];
 
 function ensureLuminSDKScript() {
   if (LUMIN_SCRIPT_LOADED || typeof document === "undefined") return;
