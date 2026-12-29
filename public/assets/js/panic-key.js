@@ -8,6 +8,10 @@ document.addEventListener("DOMContentLoaded", function () {
     const DEFAULT_PANIC_KEY = "`";
     const DEFAULT_PANIC_URL = "https://www.google.com";
         let panicNavigation = false;
+    
+    window.skipNextLeaveSitePrompt = function () {
+        panicNavigation = true;
+    };
 
     window.addEventListener("beforeunload", function (event) {
         if (panicNavigation) {

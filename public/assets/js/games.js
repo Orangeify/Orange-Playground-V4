@@ -66,6 +66,44 @@ function filterCards(searchId) {
   });
 }
 
+function getOrangePlaygroundHref(card) {
+  const embedUrl = card.url || card.embedUrl || card.src || card.link || card.href;
+  if (!embedUrl) return null;
+
+  const title = card.title || card.name || card.label || "Untitled";
+  const page = card.proxy === true
+    ? "/assessments/blooket-sg.html"
+    : "/worksheets/quizlet-hw.html";
+  return card.id != null
+    ? `${page}?type=game&id=${encodeURIComponent(card.id)}`
+    : `${page}?title=${encodeURIComponent(title)}&url=${encodeURIComponent(embedUrl)}`;
+}
+
+function handleSurpriseCardClick(img) {
+  if (CURRENT_LIBRARY !== "orange-playground" || SURPRISE_IN_PROGRESS) return;
+
+  const game = ORANGE_PLAYGROUND_CARDS[Math.floor(Math.random() * ORANGE_PLAYGROUND_CARDS.length)];
+  const href = game && getOrangePlaygroundHref(game);
+  if (!href) return;
+
+  SURPRISE_IN_PROGRESS = true;
+  img.src = "assets/imgs/games/icons/loading-surprise.gif";
+
+  const navigate = () => {
+    window.skipNextLeaveSitePrompt();
+    window.location.href = href;
+  };
+  const loader = document.querySelector(".loader");
+  if (!loader) {
+    navigate();
+    return;
+  }
+
+  loader.classList.remove("loader--hidden");
+  loader.classList.add("loader--surprise");
+  loader.addEventListener("animationend", navigate, { once: true });
+}
+
 function createCardElement(card) {
   const cardDiv = document.createElement("div");
   cardDiv.className = "square-card";
@@ -83,12 +121,7 @@ function createCardElement(card) {
   let href = card.link || card.href || card.page;
 
   if (CURRENT_LIBRARY === "orange-playground" && embedUrl) {
-    const page = card.proxy === true
-      ? "/assessments/blooket-sg.html"
-      : "/worksheets/quizlet-hw.html";
-    href = card.id != null
-      ? `${page}?type=game&id=${encodeURIComponent(card.id)}`
-      : `${page}?title=${encodeURIComponent(title.textContent)}&url=${encodeURIComponent(embedUrl)}`;
+    href = getOrangePlaygroundHref(card);
   } else if (CURRENT_LIBRARY && GN_REDIRECT_LIBS.has(CURRENT_LIBRARY)) {
     if (embedUrl) {
       href = embedUrl;
@@ -120,7 +153,10 @@ function createCardElement(card) {
     href = `${page}?title=${encodeURIComponent(title.textContent)}&url=${encodeURIComponent(embedUrl)}`;
   }
 
-  if (href) {
+  if (CURRENT_LIBRARY === "orange-playground" && Number(card.id) === 2) {
+    cardDiv.addEventListener("click", () => handleSurpriseCardClick(img));
+    cardDiv.style.cursor = "pointer";
+  } else if (href) {
     cardDiv.addEventListener("click", () => { window.location.href = href; });
     cardDiv.style.cursor = "pointer";
   }
@@ -180,6 +216,8 @@ const BLOOKET_REDIRECT_LIBS = new Set([
 
 let CURRENT_LIBRARY = null;
 let LUMIN_SCRIPT_LOADED = false;
+let ORANGE_PLAYGROUND_CARDS = [];
+let SURPRISE_IN_PROGRESS = false;
 
 function ensureLuminSDKScript() {
   if (LUMIN_SCRIPT_LOADED || typeof document === "undefined") return;
@@ -477,6 +515,7 @@ async function loadCards(libKey = "orange-playground") {
 
     if (libKey === "orange-playground") {
       CURRENT_LIBRARY = "orange-playground";
+      ORANGE_PLAYGROUND_CARDS = [];
       url = "./assets/json/games.json";
     } else {
       CURRENT_LIBRARY = lib;
@@ -518,6 +557,13 @@ async function loadCards(libKey = "orange-playground") {
     }
 
     const cards = Array.isArray(data) ? data : extractCards(data);
+    if (libKey === "orange-playground") {
+      ORANGE_PLAYGROUND_CARDS = cards.filter(card =>
+        Number.isInteger(Number(card.id)) &&
+        Number(card.id) >= 3 &&
+        getOrangePlaygroundHref(card)
+      );
+    }
     cards.forEach(card => container.appendChild(createCardElement(card)));
     filterCards("game-search");
   } catch (error) {
@@ -536,7 +582,9 @@ document.addEventListener("DOMContentLoaded", () => {
   if (select) {
     // load initial selection
     loadCards(select.value || "orange-playground");
-    select.addEventListener("change", () => loadCards(select.value || "orange-playground"));
+    select.addEventListener("change", () => {
+      loadCards(select.value || "orange-playground");
+    });
   } else {
     loadCards("orange-playground");
   }

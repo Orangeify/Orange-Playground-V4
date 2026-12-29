@@ -36,6 +36,31 @@ body {
   visibility: hidden;
 }
 
+.loader--surprise {
+  position: fixed;
+  opacity: 1;
+  visibility: visible;
+  transition: none;
+  animation: surprise-reveal 0.5s ease forwards;
+}
+
+.loader--surprise::after {
+  content: none;
+}
+
+.loader--surprise .loader-message {
+  display: none;
+}
+
+@keyframes surprise-reveal {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
 .loader-message {
   font-family: var(--main-font);
   position: absolute;
