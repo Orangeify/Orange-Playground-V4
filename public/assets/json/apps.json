@@ -31,21 +31,35 @@
     {
       "id": 6,
       "title": "Anura OS",
-      "image": "",
+      "image": "../assets/imgs/apps/anura-os.png",
       "url": "https://anura.pro/",
       "proxy": true
     },
     {
       "id": 7,
       "title": "Aptoide",
-      "image": "",
+      "image": "../assets/imgs/apps/aptoide.png",
       "url": "https://nowgg.fun/apps/aptoide/5874/aptoide.html",
+      "proxy": true
+    },
+    {
+      "id": 127,
+      "title": "Atlantic",
+      "image": "../assets/imgs/apps/atlantic.webp",
+      "url": "https://atlantic.bz/",
+      "proxy": true
+    },
+    {
+      "id": 4,
+      "title": "Azahar (3DS Emulator)",
+      "image": "../assets/imgs/apps/azahar.png",
+      "url": "https://somerandomfella.github.io/Azahar-Web/index.html",
       "proxy": true
     },
     {
       "id": 8,
       "title": "Bing",
-      "image": "",
+      "image": "../assets/imgs/apps/bing.webp",
       "url": "https://www.bing.com/",
       "proxy": true
     },
