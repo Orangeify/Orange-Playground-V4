@@ -36,6 +36,13 @@
       "proxy": true
     },
     {
+      "id": 129,
+      "title": "apksim",
+      "image": "../assets/imgs/apps/apksim.webp",
+      "url": "https://apksim.dev/latest/site-assets/playground/index.html",
+      "proxy": true
+    },
+    {
       "id": 7,
       "title": "Aptoide",
       "image": "../assets/imgs/apps/aptoide.png",
@@ -54,6 +61,13 @@
       "title": "Azahar (3DS Emulator)",
       "image": "../assets/imgs/apps/azahar.png",
       "url": "https://somerandomfella.github.io/Azahar-Web/index.html",
+      "proxy": true
+    },
+    {
+      "id": 12,
+      "title": "Bandlab",
+      "image": "../assets/imgs/apps/bandlab.png",
+      "url": "https://www.bandlab.com/",
       "proxy": true
     },
     {
@@ -92,16 +106,9 @@
       "proxy": true
     },
     {
-      "id": 12,
-      "title": "Calculator",
-      "image": "",
-      "url": "https://ti84calc.com/ti84calc",
-      "proxy": true
-    },
-    {
       "id": 13,
       "title": "Canva",
-      "image": "",
+      "image": "../assets/imgs/apps/canva.png",
       "url": "https://www.canva.com/",
       "proxy": true
     },
