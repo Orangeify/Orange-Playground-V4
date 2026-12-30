@@ -64,6 +64,20 @@
       "proxy": true
     },
     {
+      "id": 128,
+      "title": "Blender",
+      "image": "../assets/imgs/apps/blender.png",
+      "url": "https://developer.puter.com/labs/blender/",
+      "proxy": true
+    },
+    {
+      "id": 10,
+      "title": "Blooket Cheats",
+      "image": "../assets/imgs/apps/blooket-cheats.png",
+      "url": "https://gitlab.com/blooket/blooket-cheats.git",
+      "proxy": true
+    },
+    {
       "id": 9,
       "title": "Bored Button",
       "image": "../assets/imgs/apps/bored-button.jpg",
@@ -71,16 +85,9 @@
       "proxy": true
     },
     {
-      "id": 10,
-      "title": "Blooket Cheats",
-      "image": "",
-      "url": "https://xgui-client.github.io/",
-      "proxy": true
-    },
-    {
       "id": 11,
       "title": "Buzzfeed",
-      "image": "",
+      "image": "../assets/imgs/apps/buzzfeed.png",
       "url": "https://www.buzzfeed.com",
       "proxy": true
     },
