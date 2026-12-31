@@ -64,6 +64,7 @@ const messages = [
       "https://youtube.com/watch?v=dQw4w9WgXcQ",
       "AND HE SACRIFICES, THE ROOK!!!",
       "GTA 6 before OPv4 is crazy.",
+      "''Reminder to goon later'' - Heiserburg",
       "You just want to find every message..."
     ];
 

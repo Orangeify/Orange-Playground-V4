@@ -136,7 +136,7 @@
     {
       "id": 130,
       "title": "Claude",
-      "image": "../assets/imgs/apps/claude.png",
+      "image": "../assets/imgs/apps/claude.webp",
       "url": "https://claude.ai/",
       "proxy": true
     },
