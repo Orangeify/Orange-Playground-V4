@@ -37,9 +37,9 @@
     },
     {
       "id": 129,
-      "title": "apksim",
-      "image": "../assets/imgs/apps/apksim.webp",
-      "url": "https://apksim.dev/latest/site-assets/playground/index.html",
+      "title": "Apple Music",
+      "image": "../assets/imgs/apps/apple-music.png",
+      "url": "https://music.apple.com/",
       "proxy": true
     },
     {
@@ -115,21 +115,21 @@
     {
       "id": 14,
       "title": "CapCut",
-      "image": "",
+      "image": "../assets/imgs/apps/capcut.jpg",
       "url": "https://www.capcut.com/",
       "proxy": true
     },
     {
       "id": 15,
       "title": "Character.ai",
-      "image": "",
+      "image": "../assets/imgs/apps/character-ai.jpg",
       "url": "https://character.ai/",
       "proxy": true
     },
     {
       "id": 16,
       "title": "ChatGPT",
-      "image": "",
+      "image": "../assets/imgs/apps/chatgpt.png",
       "url": "https://chatgpt.com/",
       "proxy": true
     },
