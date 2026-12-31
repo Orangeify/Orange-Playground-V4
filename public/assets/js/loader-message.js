@@ -28,7 +28,7 @@ const messages = [
       "If this site offends you, I'll help you pack.",
       "Deleting System32...",
       "Congratulations! You WON!",
-      "It took me 3 months to make this.",
+      "Nearly 400 days of development. Was it worth it?",
       "''I'm gonna eat your dog.''",
       "SYNTAX Error",
       "SHE SAID SHE WAS 12!",
@@ -59,6 +59,11 @@ const messages = [
       "Yuta is a bum.",
       "From Captain Midnight. $12.95/Month? No Way!",
       "''Here's what I have that you don't. A functioning liver!'' - Spy TF2",
+      "''NOBODY LIKES YOU, BRUSSEL SPROUTS!''",
+      "Best New Years Gift ever.",
+      "https://youtube.com/watch?v=dQw4w9WgXcQ",
+      "AND HE SACRIFICES, THE ROOK!!!",
+      "GTA 6 before OPv4 is crazy.",
       "You just want to find every message..."
     ];
 

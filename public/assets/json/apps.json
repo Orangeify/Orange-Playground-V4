@@ -134,6 +134,13 @@
       "proxy": true
     },
     {
+      "id": 130,
+      "title": "Claude",
+      "image": "../assets/imgs/apps/claude.png",
+      "url": "https://claude.ai/",
+      "proxy": true
+    },
+    {
       "id": 17,
       "title": "Cool Math Games",
       "image": "",
