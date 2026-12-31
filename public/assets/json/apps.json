@@ -164,15 +164,22 @@
     {
       "id": 20,
       "title": "Crunchyroll",
-      "image": "",
+      "image": "../assets/imgs/apps/crunchyroll.png",
       "url": "https://www.crunchyroll.com/",
       "proxy": true
     },
     {
       "id": 21,
       "title": "DeepAI",
-      "image": "",
+      "image": "../assets/imgs/apps/deepai.png",
       "url": "https://deepai.org/",
+      "proxy": true
+    },
+    {
+      "id": 132,
+      "title": "DeepSeek",
+      "image": "../assets/imgs/apps/deepseek.png",
+      "url": "https://chat.deepseek.com/",
       "proxy": true
     },
     {
@@ -185,6 +192,13 @@
     {
       "id": 23,
       "title": "Disney+",
+      "image": "",
+      "url": "https://www.disneyplus.com/",
+      "proxy": true
+    },
+    {
+      "id": 131,
+      "title": "Dolphin (Wii and GameCube Emulator)",
       "image": "",
       "url": "https://www.disneyplus.com/",
       "proxy": true
