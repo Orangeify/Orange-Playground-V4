@@ -143,21 +143,21 @@
     {
       "id": 17,
       "title": "Cool Math Games",
-      "image": "",
+      "image": "../assets/imgs/apps/cool-math-games.png",
       "url": "https://www.coolmathgames.com/",
       "proxy": true
     },
     {
       "id": 18,
       "title": "CopyLeaks",
-      "image": "",
+      "image": "../assets/imgs/apps/copyleaks.png",
       "url": "https://copyleaks.com/",
       "proxy": true
     },
     {
       "id": 19,
       "title": "CrazyGames",
-      "image": "",
+      "image": "../assets/imgs/apps/crazygames.png",
       "url": "https://www.crazygames.com/",
       "proxy": true
     },
