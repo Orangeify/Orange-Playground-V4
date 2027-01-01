@@ -207,7 +207,7 @@
     {
       "id": 24,
       "title": "DuckDuckGo",
-      "image": "",
+      "image": "../assets/imgs/apps/duckduckgo.png",
       "url": "https://start.duckduckgo.com/",
       "proxy": true
     },
