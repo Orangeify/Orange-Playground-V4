@@ -200,8 +200,8 @@
       "id": 131,
       "title": "Dolphin (Wii and GameCube Emulator)",
       "image": "../assets/imgs/apps/dolphin.png",
-      "url": "https://cdn.jsdelivr.net/gh/Orangeify/dolphin-emu@main/web/index.html",
-      "proxy": false
+      "url": "https://shubin123.github.io/dolphin_web/",
+      "proxy": true
     },
     {
       "id": 24,
