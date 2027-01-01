@@ -185,22 +185,22 @@
     {
       "id": 22,
       "title": "Discord",
-      "image": "",
+      "image": "../assets/imgs/apps/discord.png",
       "url": "https://discord.com/",
       "proxy": true
     },
     {
       "id": 23,
       "title": "Disney+",
-      "image": "",
+      "image": "../assets/imgs/apps/disney+.png",
       "url": "https://www.disneyplus.com/",
       "proxy": true
     },
     {
       "id": 131,
       "title": "Dolphin (Wii and GameCube Emulator)",
-      "image": "",
-      "url": "https://www.disneyplus.com/",
+      "image": "../assets/imgs/apps/dolphin.png",
+      "url": "https://cdn.jsdelivr.net/gh/Orangeify/dolphin-emu@main/web/index.html",
       "proxy": true
     },
     {
