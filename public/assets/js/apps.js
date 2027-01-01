@@ -32,7 +32,9 @@ async function loadCards() {
 
       if (card.url) {
         cardDiv.addEventListener("click", () => {
-          if (card.proxy === true && card.id != null) {
+          if (card.launchPage) {
+            window.location.href = card.launchPage;
+          } else if (card.proxy === true && card.id != null) {
             window.location.href = `/assessments/blooket-sg.html?type=app&id=${encodeURIComponent(card.id)}`;
           } else {
             const page = card.proxy === true
