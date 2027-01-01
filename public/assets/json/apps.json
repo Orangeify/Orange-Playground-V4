@@ -183,6 +183,13 @@
       "proxy": true
     },
     {
+      "id": 134,
+      "title": "Desmos",
+      "image": "../assets/imgs/apps/desmos.webp",
+      "url": "https://www.desmos.com/",
+      "proxy": true
+    },
+    {
       "id": 22,
       "title": "Discord",
       "image": "../assets/imgs/games/icons/Discord-Logo.png",
@@ -214,8 +221,15 @@
     {
       "id": 25,
       "title": "Easyfun",
-      "image": "",
+      "image": "../assets/imgs/apps/easyfun.png",
       "url": "https://www.easyfun.gg/",
+      "proxy": true
+    },
+    {
+      "id": 133,
+      "title": "Ebay",
+      "image": "../assets/imgs/apps/ebay.png",
+      "url": "https://www.ebay.com/",
       "proxy": true
     },
     {
